@@ -1,6 +1,27 @@
 # Sydney-Trains-Project
-In light of the Covid-19 impacts on everyday life, I designed my Sydney Trains Project in June 2020 with the aim of helping people taking public transport on a regular basis. The primary service is the visual display of train delays across Sydney stations in real-time. The output includes transit location analysis, which is an analysis of network performance and train delays. Transit location analysis involves the geographical analysis of the network with a distribution display of the stations locations. The program operates through using real-time track updates (from Google Transits API) by reading constant input into the databases. The input data is displayed on a Google Map of Sydney, along with Google charts API, and is updated live. The platforms on the Google map are displayed in red for trains running late, and the trains running on-time are presented as green. I have designed this project with the intentions of creating meaningful contributions to helping my local community, and my city, to adapt in times of uncertainty by improving the safety and reducing the travel delays for commuters across Sydney.
 
-The link to my website, SilkRoad Transit, is provided here: https://hl2202.github.io/Sydney-Trains-Project/
+In response to the disruptions caused by COVID-19, I designed the **Sydney Trains Project** in June 2020 to support commuters who rely on public transport every day.  
+The goal was to create a **real-time visualisation system** that monitors train delays and network performance across Sydney in an intuitive and accessible way.
 
-Credit: Project completed under the supervision of Professor Jun Shen of the University of Wollongong School of Computing / IT, https://www.linkedin.com/in/jun-shen-him-his-37b95337/
+---
+
+## Overview
+
+This project integrates **live data streams from Google Transit APIs** to track ongoing updates from the Sydney rail network.  
+The system continuously reads data into a database and displays the results on an **interactive Google Map**, enhanced with **Google Charts** for live analytical updates.
+
+Each station is colour-coded in real time:
+
+- Red — trains running behind schedule  
+- Green — trains operating on time  
+
+Beyond simply tracking delays, the project performs **transit location and network performance analysis**, combining geographical data to highlight patterns in congestion and service reliability across Sydney’s train network.
+
+---
+
+## Purpose
+
+I built this project to make a **meaningful contribution to my local community**, especially during a time of uncertainty.  
+By improving **transparency and accessibility of transport data**, the system aims to help commuters plan their journeys more safely and efficiently, while promoting **data-driven insights into urban mobility**.
+
+---
